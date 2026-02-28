@@ -1,0 +1,38 @@
+# ============================================
+# Assistant Vocal Senior Tunisien - Requirements
+# Hackathon ENICARthage
+# ============================================
+
+# Audio Processing
+pydub>=0.25.1
+librosa>=0.10.1
+soundfile>=0.12.1
+pyaudio>=0.2.13
+
+# Speech-to-Text
+openai-whisper>=20231117
+# Note: Whisper nécessite aussi ffmpeg installé sur le système
+
+# NLP & LLM
+openai>=1.12.0
+python-dotenv>=1.0.0
+
+# Interface Web (choisir l'un ou l'autre)
+gradio>=4.0.0
+# streamlit>=1.29.0
+
+# Utilitaires
+tqdm>=4.66.0
+pandas>=2.1.0
+numpy>=1.24.0
+python-multipart>=0.0.6
+
+# API & Serveur
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# Traitement JSON
+jsonschema>=4.20.0
+
+# Visualisation (optionnel)
+matplotlib>=3.8.0

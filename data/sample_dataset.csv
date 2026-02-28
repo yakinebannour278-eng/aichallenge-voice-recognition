@@ -1,0 +1,26 @@
+id,audio_file,transcription,language_detected,language_probability,duration_seconds,hesitations_count,intent,subject,time_reference,confidence,hesitation_level,language_mix,annotated,annotator,annotation_date
+sample_001,sample_001.wav,Euh... rappelle-moi... demain matin... le docteur... à 10h,fr,0.87,7.5,5,rappel_medical,docteur,demain 10h,95%,high,mixed,True,auto-generated,2026-02-28T03:20:29.017578
+sample_002,sample_002.wav,N'oublie pas... euh... mardi... l'hôpital... pour mon rendez-vous,fr,0.87,10.2,5,rappel_medical,hôpital,mardi,84%,high,fr,True,auto-generated,2026-02-28T03:20:29.017596
+sample_003,sample_003.wav,Rappelle-moi... le médecin... euh... la semaine prochaine,fr,0.95,4.2,4,rappel_medical,médecin,la semaine prochaine,92%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017604
+sample_004,sample_004.wav,Ya wetni... goulili... mta3 el tabib... ghadwa,fr,0.91,3.1,3,rappel_medical,tabib (médecin),ghadwa (demain),95%,low,ar,True,auto-generated,2026-02-28T03:20:29.017610
+sample_005,sample_005.wav,Appelle... euh... mon fils... s'il te plaît,fr,0.93,8.4,4,appel_telephonique,fils,,96%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017615
+sample_006,sample_006.wav,Téléphone à... ma fille... elle habite à Tunis,fr,0.95,9.6,2,appel_telephonique,fille,,86%,low,fr,True,auto-generated,2026-02-28T03:20:29.017621
+sample_007,sample_007.wav,Euh... jabni... 3la... khoya,fr,0.93,9.9,4,appel_telephonique,khoya (mon frère),,82%,high,ar,True,auto-generated,2026-02-28T03:20:29.017625
+sample_008,sample_008.wav,Chnouwa... el météo... demain?,fr,0.97,5.3,2,meteo,demain,demain,86%,low,mixed,True,auto-generated,2026-02-28T03:20:29.017630
+sample_009,sample_009.wav,Est-ce qu'il va... euh... pleuvoir... aujourd'hui?,fr,0.91,6.4,4,meteo,aujourd'hui,aujourd'hui,88%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017635
+sample_010,sample_010.wav,El haoua... kifesh... ghadwa?,fr,0.87,10.1,2,meteo,ghadwa (demain),ghadwa (demain),79%,low,ar,True,auto-generated,2026-02-28T03:20:29.017639
+sample_011,sample_011.wav,Quelle... euh... heure il est?,fr,0.91,10.4,3,heure,,maintenant,74%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017644
+sample_012,sample_012.wav,9addesh... el waqt... tawa?,fr,0.9,7.2,2,heure,,maintenant,93%,low,ar,True,auto-generated,2026-02-28T03:20:29.017648
+sample_013,sample_013.wav,C'est quand... euh... mon médicament... du soir?,fr,0.89,3.8,4,medicament,médicament du soir,soir,82%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017653
+sample_014,sample_014.wav,Rappelle-moi... les pilules... euh... pour le diabète,fr,0.86,8.3,4,medicament,pilules diabète,,97%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017658
+sample_015,sample_015.wav,Eddowa... mta3... euh... el sehar... waqtech?,fr,0.88,5.9,5,medicament,eddowa (médicament),,74%,high,ar,True,auto-generated,2026-02-28T03:20:29.017663
+sample_016,sample_016.wav,J'ai besoin... d'aide! C'est urgent!,fr,0.86,11.5,1,urgence,aide,maintenant,74%,low,fr,True,auto-generated,2026-02-28T03:20:29.017667
+sample_017,sample_017.wav,Appelle... les secours! S'il te plaît!,fr,0.97,7.2,1,urgence,secours,maintenant,92%,low,fr,True,auto-generated,2026-02-28T03:20:29.017671
+sample_018,sample_018.wav,Ajoute... euh... le numéro... de mon voisin,fr,0.9,3.1,4,contact,voisin,,96%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017676
+sample_019,sample_019.wav,Quel est... le numéro... de ma nièce?,fr,0.88,9.0,2,contact,nièce,,89%,low,fr,True,auto-generated,2026-02-28T03:20:29.017680
+sample_020,sample_020.wav,Envoie un message... euh... à ma sœur... dis-lui que j'arrive,fr,0.85,7.6,4,message,sœur,,80%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017699
+sample_021,sample_021.wav,SMS... à... euh... Ahmed... pour le rendez-vous,fr,0.93,7.2,5,message,Ahmed,,77%,high,fr,True,auto-generated,2026-02-28T03:20:29.017706
+sample_022,sample_022.wav,Mets... la radio... s'il te plaît,fr,0.85,11.5,2,radio,radio,,84%,low,fr,True,auto-generated,2026-02-28T03:20:29.017711
+sample_023,sample_023.wav,Je veux... écouter... euh... Radio Nationale,fr,0.95,7.7,4,radio,Radio Nationale,,96%,medium,fr,True,auto-generated,2026-02-28T03:20:29.017716
+sample_024,sample_024.wav,El radio... mta3... Tounes... jibha,fr,0.88,10.4,3,radio,radio tunisienne,,93%,low,ar,True,auto-generated,2026-02-28T03:20:29.017721
+sample_025,sample_025.wav,Euh... comment... je fais... pour...?,fr,0.87,6.7,5,autre,,,92%,high,fr,True,auto-generated,2026-02-28T03:20:29.017725
